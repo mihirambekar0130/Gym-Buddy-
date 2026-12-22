@@ -1,0 +1,6 @@
+{
+  "name": "GymBuddy",
+  "description": "Visual fitness check-in studio that reviews workout form, meal photos, and gym equipment to generate personalized schedules, nutrition guidance, and joint safety recommendations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
